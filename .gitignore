@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Environment & secrets
+.env
+backend/.env
+frontend/.env
+.env.local
+.env.*.local
+
+# Local data & uploads
+backend/data/
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
