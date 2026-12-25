@@ -155,7 +155,7 @@ CREATE TABLE IF NOT EXISTS benchmark_runs (
 Le 4 pagine condividono la sidebar di navigazione, lo stato del PDF caricato e il `<TelemetryBanner />`, ma hanno **controlli, input e visualizzazioni completamente diversi**.
 
 ### Schermata 1 — Supervisor (`SupervisorPage.tsx`)
-* **Modelli target:** Decision Models (`perplexity/pplx-decider-flash-v1.3`, `cloudflare/clef-flash`, ecc. via `/decisions`) o LLM/local adapter.
+* **Modelli target:** Decision Models (`perplexity/guardian-1-decider`, `cloudflare/clef-flash`, ecc. via `/decisions`) o LLM/local adapter.
 * **UI Input:**
   - Stato sintetico del documento (JSON modificabile o generato dall'header del PDF caricato).
   - Lista delle **route chiuse** configurabili (`ROUTE_OCR`, `ROUTE_VALIDATION`, `ROUTE_DOC_GEN`, `ESCALATE_HITL`, `OTHER`).
